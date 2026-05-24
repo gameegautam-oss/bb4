@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1a1a2e;
+  --color-gold: #f5a623;
+  --color-gold-hover: #d48c1b;
+  --color-offwhite: #f8f9fa;
+  
+  --font-serif: var(--font-playfair), serif;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-offwhite text-gray-900 font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.breadcrumb-item:not(:last-child)::after {
+  content: "/";
+  @apply mx-2 text-gray-400;
+}
+
+
+.tool-card {
+  @apply bg-white p-6 rounded-lg shadow-sm border-l-4 border-l-transparent transition-all duration-300 hover:border-l-gold hover:shadow-lg hover:-translate-y-1;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #1a1a2e 0%, #252545 100%);
+}
+
+
+.btn-primary {
+  @apply bg-gold text-navy font-bold py-3 px-8 rounded hover:opacity-90 transition-all inline-block text-center cursor-pointer;
+}
+
+.btn-outline {
+  @apply border border-white/30 text-white font-bold py-3 px-8 rounded hover:bg-white/10 transition-all inline-block text-center cursor-pointer;
+}

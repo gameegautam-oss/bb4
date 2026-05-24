@@ -1,0 +1,6 @@
+{
+  "name": "BookBoss",
+  "description": "Your Ultimate Book Companion - Free AI-powered tools for readers, writers, and students. Featuring book summaries, word counters, writing prompt generators, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
